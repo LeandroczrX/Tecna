@@ -4,10 +4,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tecna</title>
+    <title>TECNA - Tecnologia</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            color: #222;
+        }
+
+        header {
+            background-color: #12345a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #1d4e80;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .inicio {
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .inicio h2 {
+            color: #12345a;
+        }
+
+        .servicos {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .caixa {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 10px;
+            display: inline-block;
+            border-radius: 8px;
+        }
+
+        .caixa h3 {
+            color: #1d4e80;
+        }
+
+        footer {
+            background-color: #12345a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1> Tecna</h1>
-    <p>Este site executado com Docker.</p>
+
+    <header>
+        <h1>TECNA</h1>
+        <p>Soluções em tecnologia</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+    </nav>
+
+    <section class="inicio" id="inicio">
+        <h2>Bem-vindo à TECNA!</h2>
+
+        <p>
+            A TECNA é uma empresa fictícia que oferece soluções
+            tecnológicas para facilitar o dia a dia de pessoas e empresas.
+        </p>
+    </section>
+
+    <section class="servicos" id="servicos">
+        <h2>Nossos serviços</h2>
+
+        <div class="caixa">
+            <h3>Criação de sites</h3>
+            <p>Desenvolvimento de sites para empresas e projetos.</p>
+        </div>
+
+        <div class="caixa">
+            <h3>Manutenção</h3>
+            <p>Manutenção de computadores e equipamentos.</p>
+        </div>
+
+        <div class="caixa">
+            <h3>Suporte técnico</h3>
+            <p>Ajuda para resolver problemas com tecnologia.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>TECNA - 2026</p>
+    </footer>
+
 </body>
 </html>
